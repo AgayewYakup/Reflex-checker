@@ -1,0 +1,32 @@
+body{
+    background-color: grey;
+    overflow: hidden;
+    user-select: none;
+}
+.container{
+    width: 600px;
+    height: 800px;
+    background-color: crimson;
+    border: none;
+    border-radius: 100px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%); 
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+.d1{
+    text-align: center;
+    font-size: 4rem;
+    color: aliceblue;
+}
+.btn1{
+    font-size: 3rem;
+    border: none;
+    border-radius: 100px;
+    padding: 10px;
+    background-color: rgb(255, 217, 203);
+}
